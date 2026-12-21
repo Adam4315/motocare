@@ -43,7 +43,7 @@ Data contoh (2 pelanggan, 4 motor, 5 jenis servis, 2 servis) otomatis dimuat set
 
 Rumus biaya: tarif jenis servis × faktor jenis motor, dikurangi diskon member 10% dari biaya jasa, lalu ditambah PPN 11%.
 
-Slide presentasi: [`docs/MotoCare-5-Konsep-OOP.pptx`](docs/MotoCare-5-Konsep-OOP.pptx). Screenshot tiap fitur ada di [`docs/screenshots`](docs/screenshots).
+Slide presentasi: [PDF](docs/MotoCare-5-Konsep-OOP.pdf), [PPTX](docs/MotoCare-5-Konsep-OOP.pptx), atau online di [tugas.adambravia.site](https://tugas.adambravia.site/). Screenshot tiap fitur ada di [`docs/screenshots`](docs/screenshots).
 
 ## Anggota
 
